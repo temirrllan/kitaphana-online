@@ -15,3 +15,5 @@
 | Оқырман | bakdaulet@tou.edu.kz | reader123 |
 | Кітапханашы | librarian@kitaphana.kz | lib123 |
 | Меңгеруші | admin@kitaphana.kz | admin123 |
+
+Жұмыс нұсқасы: https://kitaphana-online.vercel.app
